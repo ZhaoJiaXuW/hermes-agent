@@ -1,0 +1,19 @@
+# WEAT Agent — AI 辅助开发规范
+# 本文件与 CLAUDE.md 内容一致，供 Cursor 等 AI 工具读取
+
+本项目是基于 hermes-agent (https://github.com/NousResearch/hermes-agent) 的二次开发项目。
+
+## 核心规则
+
+1. 本仓库是 fork，不是原始仓库
+2. upstream (官方) 只读，origin (ZhaoJiaXuW) 是我们的
+3. main 分支只用于同步上游，禁止直接 commit
+4. develop 是开发分支，功能分支从 develop 切出
+5. 提交遵循 Conventional Commits 中文格式
+6. 修改上游文件必须加 # WEAT-PATCH 注释说明原因
+7. 不自动 git push
+8. 优先保留上游 bug fix 和安全修复
+9. 代码标识符用英文，注释可用中文
+10. 不提交敏感信息
+
+详细规范见 CLAUDE.md
